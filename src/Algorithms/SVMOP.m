@@ -87,7 +87,7 @@ classdef SVMOP < Algorithm
                 else
                     weightsTrain = ones(size(trainTargets));
                 end
-                models{i} = svmtrain(weightsTrain, etiquetas_train, train.patterns, options);
+                models{i} = svmtrain(weightsTrain, etiquetas_train, patterns, options);
                 if(numel(models{i}.SVs)==0)
                     disp('Something went wrong. Please check the training patterns.')
                 end
